@@ -1,0 +1,1074 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#142b40">
+
+<title>Clínica Ódora | Odontologia em Tatuí</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #142b40;
+  --blue: #25465e;
+  --gold: #b99a67;
+  --cream: #f5f2eb;
+  --white: #fff;
+  --text: #25333d;
+  --muted: #7b858b;
+  --line: #e5e2da;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* HEADER */
+
+header {
+  width: 100%;
+  min-height: 86px;
+  padding: 15px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #eae8e2;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo strong {
+  font-family: 'Manrope', sans-serif;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: var(--navy);
+}
+
+.logo span {
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 4px;
+  margin-top: 2px;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+nav a {
+  font-size: 12px;
+  font-weight: 600;
+  color: #52616c;
+  transition: .2s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+nav .nav-button {
+  background: var(--navy);
+  color: white;
+  padding: 14px 22px;
+  border-radius: 2px;
+}
+
+nav .nav-button:hover {
+  background: var(--gold);
+  color: white;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 680px;
+  background: var(--cream);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 60px;
+  padding: 75px 7%;
+}
+
+.hero-content {
+  max-width: 590px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 35px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.hero h1 {
+  color: var(--navy);
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(45px, 5.3vw, 73px);
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+  margin-bottom: 25px;
+}
+
+.hero h1 em {
+  color: var(--gold);
+  font-weight: 400;
+}
+
+.hero-description {
+  color: #727d83;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 450px;
+  margin-bottom: 34px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 24px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .25s;
+}
+
+.button-primary {
+  background: var(--navy);
+  color: white;
+}
+
+.button-primary:hover {
+  background: var(--gold);
+  transform: translateY(-3px);
+}
+
+.button-secondary {
+  color: var(--navy);
+  border-bottom: 1px solid var(--gold);
+  padding: 12px 0;
+}
+
+.hero-visual {
+  position: relative;
+  min-width: 0;
+  height: 510px;
+  background: linear-gradient(145deg, #d5dedc, #aab9b7, #657f83);
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.hero-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-stamp {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  background: white;
+  padding: 20px 24px;
+  max-width: calc(100% - 50px);
+  color: var(--navy);
+  box-shadow: 0 8px 25px #00000012;
+}
+
+.hero-stamp span {
+  display: block;
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.hero-stamp strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+/* FAIXA */
+
+.highlights {
+  background: var(--navy);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 30px 7%;
+  color: white;
+}
+
+.highlight {
+  text-align: center;
+  padding: 10px 20px;
+  border-right: 1px solid #ffffff30;
+}
+
+.highlight:last-child {
+  border: none;
+}
+
+.highlight span {
+  display: block;
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-bottom: 9px;
+  text-transform: uppercase;
+}
+
+.highlight strong {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* SERVIÇOS */
+
+.services {
+  padding: 105px 7%;
+  background: white;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-label {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(35px, 4vw, 53px);
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 520px;
+  margin: 17px auto 0;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.service-card {
+  min-height: 225px;
+  padding: 28px 23px;
+  background: #f7f6f2;
+  border: 1px solid #efede7;
+  transition: .3s;
+}
+
+.service-card:hover {
+  background: var(--navy);
+  transform: translateY(-5px);
+}
+
+.service-card .number {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  margin-bottom: 35px;
+}
+
+.service-card h3 {
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  transition: .3s;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  transition: .3s;
+}
+
+.service-card:hover h3,
+.service-card:hover p {
+  color: white;
+}
+
+/* SOBRE */
+
+.about {
+  background: var(--cream);
+  padding: 100px 7%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 75px;
+}
+
+.about-image {
+  height: 480px;
+  min-width: 0;
+  background: linear-gradient(145deg, #c4d1cf, #6e898d);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-content h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--navy);
+  font-size: clamp(36px, 4vw, 53px);
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+.about-content h2 em {
+  color: var(--gold);
+}
+
+.about-content p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  margin-top: 23px;
+}
+
+.about-line {
+  width: 55px;
+  height: 2px;
+  background: var(--gold);
+  margin-top: 30px;
+}
+
+/* PROPÓSITO */
+
+.quote-section {
+  padding: 95px 7%;
+  background: var(--blue);
+  text-align: center;
+  color: white;
+}
+
+.quote-section .section-label {
+  color: #d6bc91;
+}
+
+.quote-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 4.5vw, 57px);
+  font-weight: 400;
+  line-height: 1.3;
+  max-width: 800px;
+  margin: auto;
+}
+
+.quote-section h2 em {
+  color: #d6bc91;
+}
+
+.quote-section p {
+  color: #d6e0e3;
+  max-width: 550px;
+  margin: 22px auto 0;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* CONTATO */
+
+.contact {
+  padding: 105px 7%;
+  background: #fff;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 65px;
+  align-items: center;
+}
+
+.contact-intro h2 {
+  color: var(--navy);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(39px, 4.5vw, 57px);
+  line-height: 1.15;
+  font-weight: 400;
+}
+
+.contact-intro p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 22px 0 30px;
+  max-width: 430px;
+}
+
+.contact-box {
+  background: var(--cream);
+  padding: 32px;
+  border-top: 3px solid var(--gold);
+}
+
+.contact-item {
+  padding: 18px 0;
+  border-bottom: 1px solid #dedbd3;
+}
+
+.contact-item:last-child {
+  border: none;
+}
+
+.contact-item span {
+  display: block;
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.contact-item strong,
+.contact-item a {
+  color: var(--navy);
+  font-size: 14px;
+  line-height: 1.8;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+  color: var(--gold);
+}
+
+/* FOOTER */
+
+footer {
+  background: #102438;
+  color: white;
+  padding: 45px 7% 24px;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding-bottom: 35px;
+}
+
+.footer-logo {
+  font-family: 'Manrope', sans-serif;
+  font-size: 34px;
+  letter-spacing: 5px;
+  font-weight: 800;
+}
+
+.footer-logo span {
+  display: block;
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer-links a {
+  color: #d5dce0;
+  font-size: 12px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #ffffff25;
+  padding-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #b5c0c7;
+  font-size: 11px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  z-index: 200;
+  bottom: 23px;
+  right: 23px;
+  padding: 16px 21px;
+  border-radius: 40px;
+  color: white;
+  background: #218b59;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 5px 25px #0003;
+  transition: .2s;
+}
+
+.whatsapp:hover {
+  transform: translateY(-4px);
+}
+
+/* RESPONSIVIDADE */
+
+@media(max-width: 1000px) {
+  .hero {
+    gap: 35px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about {
+    gap: 40px;
+  }
+}
+
+@media(max-width: 760px) {
+  header {
+    padding: 17px 6%;
+    flex-wrap: wrap;
+    gap: 17px;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+
+  nav .nav-button {
+    padding: 11px 13px;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 60px 7%;
+    gap: 40px;
+  }
+
+  .hero-visual {
+    height: 410px;
+  }
+
+  .highlights {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .highlight {
+    border-right: none;
+    border-bottom: 1px solid #ffffff30;
+    padding: 16px;
+  }
+
+  .highlight:last-child {
+    border: none;
+  }
+
+  .services,
+  .contact {
+    padding: 75px 7%;
+  }
+
+  .about {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 75px 7%;
+  }
+
+  .about-image {
+    height: 350px;
+  }
+
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+  }
+
+  .quote-section {
+    padding: 75px 7%;
+  }
+}
+
+@media(max-width: 480px) {
+  .logo strong {
+    font-size: 25px;
+  }
+
+  .hero {
+    padding: 50px 6%;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-visual {
+    height: 340px;
+  }
+
+  .hero-stamp {
+    left: 13px;
+    bottom: 13px;
+    padding: 15px;
+  }
+
+  .hero-stamp strong {
+    font-size: 16px;
+  }
+
+  .services-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .service-card {
+    min-height: 175px;
+  }
+
+  .service-card .number {
+    margin-bottom: 22px;
+  }
+
+  .about-image {
+    height: 280px;
+  }
+
+  .contact-box {
+    padding: 22px;
+  }
+
+  .footer-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+  .whatsapp {
+    right: 13px;
+    bottom: 13px;
+    padding: 14px 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="#inicio" class="logo">
+    <strong>ÓDORA</strong>
+    <span>CLÍNICA ODONTOLÓGICA</span>
+  </a>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">A clínica</a>
+    <a href="#contato" class="nav-button">Agendar ↗</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+
+  <div class="hero-content">
+
+    <div class="eyebrow">Odontologia em Tatuí</div>
+
+    <h1>
+      Um novo olhar para o cuidado com o <em>sorriso.</em>
+    </h1>
+
+    <p class="hero-description">
+      Cuidado odontológico em diferentes especialidades,
+      com atenção às necessidades de cada paciente.
+      Conheça a Clínica Ódora.
+    </p>
+
+    <div class="hero-buttons">
+
+      <a class="button button-primary"
+         href="https://wa.me/5515998505521?text=Olá!%20Gostaria%20de%20informações%20sobre%20a%20Clínica%20Ódora."
+         target="_blank" rel="noopener">
+        Agende sua consulta ↗
+      </a>
+
+      <a class="button button-secondary" href="#servicos">
+        Conheça os serviços
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="hero-visual">
+
+    <img
+      src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85"
+      alt=""
+      onerror="this.remove();">
+
+    <div class="hero-stamp">
+      <span>CLÍNICA ÓDORA</span>
+      <strong>Seu sorriso merece atenção.</strong>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- INFORMAÇÕES -->
+<div class="highlights">
+
+  <div class="highlight">
+    <span>Onde estamos</span>
+    <strong>Centro · Tatuí, SP</strong>
+  </div>
+
+  <div class="highlight">
+    <span>Durante a semana</span>
+    <strong>Segunda a sexta · 8h às 18h</strong>
+  </div>
+
+  <div class="highlight">
+    <span>Aos sábados</span>
+    <strong>8h às 12h</strong>
+  </div>
+
+</div>
+
+<!-- SERVIÇOS -->
+<section class="services" id="servicos">
+
+  <div class="section-heading">
+    <div class="section-label">Especialidades</div>
+
+    <h2>Cuidado em cada detalhe.</h2>
+
+    <p>
+      Conheça os serviços odontológicos disponíveis
+      na Clínica Ódora. Os procedimentos são definidos
+      após avaliação profissional.
+    </p>
+  </div>
+
+  <div class="services-grid">
+
+    <article class="service-card">
+      <div class="number">01</div>
+      <h3>Clínica Geral</h3>
+      <p>Acompanhamento e cuidados gerais com a saúde bucal.</p>
+    </article>
+
+    <article class="service-card">
+      <div class="number">02</div>
+      <h3>Limpeza / Profilaxia</h3>
+      <p>Higienização profissional e cuidados preventivos.</p>
+    </article>
+
+    <article class="service-card">
+      <div class="number">03</div>
+      <h3>Clareamento</h3>
+      <p>Procedimentos estéticos para o sorriso, com avaliação.</p>
+    </article>
+
+    <article class="service-card">
+      <div class="number">04</div>
+      <h3>Ortodontia / Aparelho</h3>
+      <p>Acompanhamento ortodôntico e alinhamento dentário.</p>
+    </article>
+
+    <article class="service-card">
+      <div class="number">05</div>
+      <h3>Implantes</h3>
+      <p>Planejamento de tratamentos com implantes dentários.</p>
+    </article>
+
+    <article class="service-card">
+      <div class="number">06</div>
+      <h3>Prótese Dentária</h3>
+      <p>Soluções protéticas conforme cada necessidade.</p>
+    </article>
+
+    <article class="service-card">
+      <div class="number">07</div>
+      <h3>Facetas / Lentes de Contato Dental</h3>
+      <p>Tratamentos estéticos planejados individualmente.</p>
+    </article>
+
+    <article class="service-card">
+      <div class="number">08</div>
+      <h3>Tratamento de Canal</h3>
+      <p>Tratamentos endodônticos com avaliação profissional.</p>
+    </article>
+
+  </div>
+
+</section>
+
+<!-- SOBRE -->
+<section class="about" id="sobre">
+
+  <div class="about-image">
+
+    <img
+      src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1200&q=85"
+      alt=""
+      onerror="this.remove();">
+
+  </div>
+
+  <div class="about-content">
+
+    <div class="section-label">Conheça a Ódora</div>
+
+    <h2>
+      Odontologia com atenção ao que realmente <em>importa.</em>
+    </h2>
+
+    <p>
+      Cada sorriso tem sua história e cada pessoa tem
+      necessidades diferentes. Por isso, o cuidado odontológico
+      começa com uma avaliação individual e um planejamento
+      adequado.
+    </p>
+
+    <p>
+      A Clínica Ódora reúne diferentes áreas da odontologia
+      para oferecer opções de atendimento em Tatuí.
+    </p>
+
+    <div class="about-line"></div>
+
+  </div>
+
+</section>
+
+<!-- PROPÓSITO -->
+<section class="quote-section">
+
+  <div class="section-label">Nosso compromisso</div>
+
+  <h2>
+    Cuidado que começa na atenção
+    e se constrói em cada <em>detalhe.</em>
+  </h2>
+
+  <p>
+    Um atendimento odontológico deve considerar cada pessoa
+    de forma individual, respeitando suas necessidades
+    e buscando um cuidado responsável.
+  </p>
+
+</section>
+
+<!-- CONTATO -->
+<section class="contact" id="contato">
+
+  <div class="contact-layout">
+
+    <div class="contact-intro">
+
+      <div class="section-label">Entre em contato</div>
+
+      <h2>
+        Vamos conversar sobre seu próximo atendimento?
+      </h2>
+
+      <p>
+        Fale com a Clínica Ódora pelo WhatsApp para consultar
+        informações e verificar disponibilidade de horários.
+      </p>
+
+      <a class="button button-primary"
+         href="https://wa.me/5515998505521?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta."
+         target="_blank" rel="noopener">
+        Falar pelo WhatsApp ↗
+      </a>
+
+    </div>
+
+    <div class="contact-box">
+
+      <div class="contact-item">
+        <span>Endereço</span>
+        <a href="https://www.google.com/maps/search/?api=1&query=Centro+Empresarial+Bar%C3%A3o+de+Tatu%C3%AD%2C+R.+Maneco+Pereira%2C+330%2C+Sala+27%2C+Tatu%C3%AD%2C+SP"
+           target="_blank" rel="noopener">
+          Centro Empresarial Barão de Tatuí<br>
+          R. Maneco Pereira, 330 - Sl 27<br>
+          Tatuí, SP ↗
+        </a>
+      </div>
+
+      <div class="contact-item">
+        <span>WhatsApp</span>
+        <a href="https://wa.me/5515998505521"
+           target="_blank" rel="noopener">
+          +55 15 99850-5521
+        </a>
+      </div>
+
+      <div class="contact-item">
+        <span>Horários</span>
+        <strong>
+          Segunda a sexta: 8h às 18h<br>
+          Sábado: 8h às 12h
+        </strong>
+      </div>
+
+      <div class="contact-item">
+        <span>Instagram</span>
+        <a href="https://www.instagram.com/clinicaodora/"
+           target="_blank" rel="noopener">
+          @clinicaodora ↗
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- RODAPÉ -->
+<footer>
+
+  <div class="footer-top">
+
+    <div class="footer-logo">
+      ÓDORA
+      <span>CLÍNICA ODONTOLÓGICA</span>
+    </div>
+
+    <div class="footer-links">
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">A clínica</a>
+      <a href="#contato">Contato</a>
+      <a href="https://www.instagram.com/clinicaodora/"
+         target="_blank" rel="noopener">Instagram ↗</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Clínica Ódora. Todos os direitos reservados.</span>
+    <span>Tatuí · São Paulo</span>
+  </div>
+
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/5515998505521"
+   target="_blank" rel="noopener">
+  WhatsApp ↗
+</a>
+
+</body>
+</html>
